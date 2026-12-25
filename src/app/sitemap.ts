@@ -3,7 +3,7 @@ import type { MetadataRoute } from "next";
 import { CATEGORIES } from "@/config/categories";
 import { absoluteUrl } from "@/config/site";
 import { TOOLS, getToolsByCategory, newestUpdate, toolHref, toolUpdated } from "@/config/tools";
-import { GUIDES, guideHref } from "@/guides";
+import { SEARCHABLE_GUIDES, guideHref } from "@/guides";
 
 /**
  * Generated from the registry, so a new tool appears here automatically —
@@ -41,12 +41,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   // Dated by when each guide's text last changed, not by the deploy.
-  const newestGuide = GUIDES.reduce((latest, guide) => (guide.updated > latest ? guide.updated : latest), "");
+  const newestGuide = SEARCHABLE_GUIDES.reduce((latest, guide) => (guide.updated > latest ? guide.updated : latest), "");
   const guidePages: MetadataRoute.Sitemap = [
     ...(newestGuide
       ? [{ url: absoluteUrl("/guides"), lastModified: new Date(`${newestGuide}T00:00:00Z`) }]
       : []),
-    ...GUIDES.map((guide) => ({
+    ...SEARCHABLE_GUIDES.map((guide) => ({
       url: absoluteUrl(guideHref(guide)),
       lastModified: new Date(`${guide.updated}T00:00:00Z`),
     })),

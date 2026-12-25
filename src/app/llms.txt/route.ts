@@ -1,7 +1,7 @@
 import { CATEGORIES } from "@/config/categories";
 import { absoluteUrl, siteConfig } from "@/config/site";
 import { getToolsByCategory, newestUpdate, TOOLS, toolHref } from "@/config/tools";
-import { GUIDE_TOPICS, GUIDES, guideHref } from "@/guides";
+import { GUIDE_TOPICS, SEARCHABLE_GUIDES, guideHref } from "@/guides";
 
 /**
  * Serves /llms.txt (https://llmstxt.org): a plain-Markdown map of the site for
@@ -61,7 +61,7 @@ export function GET() {
     link("All guides", "/guides", "Plain-language guides to everyday jobs with PDFs, photos, numbers and passwords."),
   );
   for (const topic of GUIDE_TOPICS) {
-    for (const guide of GUIDES.filter((candidate) => candidate.topic === topic)) {
+    for (const guide of SEARCHABLE_GUIDES.filter((candidate) => candidate.topic === topic)) {
       lines.push(link(guide.title, guideHref(guide), guide.description));
     }
   }

@@ -108,6 +108,64 @@ export const GUIDES: Guide[] = [
 
 const bySlug = new Map(GUIDES.map((guide) => [guide.slug, guide]));
 
+/**
+ * Guides kept out of search engines: their pages say noindex, and the sitemap
+ * and llms.txt leave them out. People can still open them and the site still
+ * links to them. To bring one back, delete its line.
+ */
+export const HIDDEN_FROM_SEARCH = new Set([
+  "apr-vs-interest-rate",
+  "best-image-size-for-a-website",
+  "camelcase-vs-snake-case",
+  "count-words-in-a-pdf",
+  "ctc-vs-in-hand-salary",
+  "curly-quotes-to-straight-quotes",
+  "currency-conversion-and-fees",
+  "email-signature-image-size",
+  "height-in-feet-and-centimetres",
+  "how-long-should-a-cover-letter-be",
+  "how-much-car-loan-can-i-afford",
+  "how-much-house-deposit-do-i-need",
+  "how-to-add-bookmarks-to-a-pdf",
+  "how-to-convert-svg-to-png",
+  "how-to-convert-word-to-pdf",
+  "how-to-decode-a-jwt",
+  "how-to-download-a-youtube-thumbnail",
+  "how-to-make-a-round-profile-picture",
+  "how-to-pick-colours-from-an-image",
+  "how-to-remove-duplicate-lines",
+  "how-to-sort-a-list-naturally",
+  "how-to-watermark-a-pdf",
+  "how-to-watermark-photos",
+  "knots-to-mph-and-kmh",
+  "kw-vs-kwh",
+  "markup-vs-margin",
+  "meta-description-length",
+  "one-page-resume",
+  "photo-to-black-and-white",
+  "print-pdf-in-black-and-white",
+  "product-photo-size-for-online-shops",
+  "qr-code-for-a-restaurant-menu",
+  "qr-code-for-google-reviews",
+  "remove-blank-pages-from-a-pdf",
+  "resume-vs-cv",
+  "resume-with-no-experience",
+  "reverse-pdf-page-order",
+  "running-pace-and-speed",
+  "structured-data-schema-basics",
+  "troy-ounce-vs-ounce",
+  "uk-take-home-pay-2026-27",
+  "vcard-qr-code-for-business-cards",
+  "weekly-vs-monthly-loan-payments",
+  "what-does-lorem-ipsum-mean",
+]);
+
+for (const slug of HIDDEN_FROM_SEARCH) {
+  if (!bySlug.has(slug)) throw new Error(`HIDDEN_FROM_SEARCH names a guide that does not exist: ${slug}`);
+}
+
+export const SEARCHABLE_GUIDES = GUIDES.filter((guide) => !HIDDEN_FROM_SEARCH.has(guide.slug));
+
 export function getGuide(slug: string): Guide | undefined {
   return bySlug.get(slug);
 }

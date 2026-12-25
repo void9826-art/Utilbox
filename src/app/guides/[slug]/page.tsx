@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 import { Breadcrumbs } from "@/components/tool/sections";
 import { ToolGrid } from "@/components/tool/tool-card";
 import { getRelatedTools, getTool, toolHref } from "@/config/tools";
-import { GUIDES, getGuide, guideHref, type Guide } from "@/guides";
+import { GUIDES, getGuide, guideHref, HIDDEN_FROM_SEARCH, type Guide } from "@/guides";
 import { articleSchema, breadcrumbSchema, buildMetadata, jsonLdScript } from "@/lib/seo";
 import { formatLongDate } from "@/lib/utils";
 import type { ToolMeta } from "@/types/tool";
@@ -28,6 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<RouteParams
     title: guide.seoTitle,
     description: guide.description,
     path: guideHref(guide),
+    noindex: HIDDEN_FROM_SEARCH.has(guide.slug),
   });
   return {
     ...metadata,
