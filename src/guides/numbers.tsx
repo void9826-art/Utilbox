@@ -651,12 +651,12 @@ export const numberGuides: Guide[] = [
   {
     slug: "what-your-bmi-means",
     topic: "Calculations",
-    title: "What your BMI means — and what it cannot tell you",
-    seoTitle: "What Your BMI Means — and What It Misses",
+    title: "What your BMI means, and the healthy weight for your height",
+    seoTitle: "Healthy Weight for Your Height, and What BMI Means",
     description:
-      "How BMI is calculated, what the WHO categories mean, the healthy weight range for your height, and the real limits of BMI for individuals.",
+      "The healthy weight range for your height in kg and lb, how BMI is calculated, what the WHO categories mean, and what BMI cannot tell you.",
     published: PUBLISHED,
-    updated: UPDATED,
+    updated: "2026-12-25",
     tools: ["bmi-calculator", "weight-converter", "length-converter"],
     Body: function Body() {
       return (
@@ -696,45 +696,66 @@ export const numberGuides: Guide[] = [
             The obese range is further divided into class I (30 to 34.9), class II (35 to 39.9) and
             class III (40 and above). The categories are the same for men and women.
           </p>
+
+          <h2>Healthy weight for your height</h2>
           <p>
-            Working backwards gives a healthy weight range for a height. At 1.75 m that is roughly
-            56.7–76.3 kg — the weights that put BMI between 18.5 and 24.9. The table shows the weight
-            at each end of that range for a few heights.
+            Turn the formula around and it gives a weight range: weight = BMI × height². At 1.70 m, 18.5 × 1.70²
+            = 53.5 kg and 24.9 × 1.70² = 72.0 kg. The table shows the healthy range for adults, BMI 18.5 to 24.9:
           </p>
           <table>
             <thead>
               <tr>
                 <th>Height</th>
-                <th>BMI 18.5</th>
-                <th>BMI 24.9</th>
+                <th>Kilograms</th>
+                <th>Pounds</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td>1.60 m</td>
-                <td>47.4 kg</td>
-                <td>63.7 kg</td>
+                <td>152 cm (5 ft 0)</td>
+                <td>42.7–57.5</td>
+                <td>94–127</td>
               </tr>
               <tr>
-                <td>1.70 m</td>
-                <td>53.5 kg</td>
-                <td>72.0 kg</td>
+                <td>160 cm (5 ft 3)</td>
+                <td>47.4–63.7</td>
+                <td>104–141</td>
               </tr>
               <tr>
-                <td>1.75 m</td>
-                <td>56.7 kg</td>
-                <td>76.3 kg</td>
+                <td>168 cm (5 ft 6)</td>
+                <td>52.2–70.3</td>
+                <td>115–155</td>
               </tr>
               <tr>
-                <td>1.80 m</td>
-                <td>59.9 kg</td>
-                <td>80.7 kg</td>
+                <td>170 cm (5 ft 7)</td>
+                <td>53.5–72.0</td>
+                <td>118–159</td>
+              </tr>
+              <tr>
+                <td>175 cm (5 ft 9)</td>
+                <td>56.7–76.3</td>
+                <td>125–168</td>
+              </tr>
+              <tr>
+                <td>180 cm (5 ft 11)</td>
+                <td>59.9–80.7</td>
+                <td>132–178</td>
+              </tr>
+              <tr>
+                <td>183 cm (6 ft 0)</td>
+                <td>62.0–83.4</td>
+                <td>137–184</td>
               </tr>
             </tbody>
           </table>
           <p>
-            Notice how wide each range is — about 16 to 21 kg. BMI does not name an ideal weight; it
-            describes a broad band.
+            The <Link href="/calculators/bmi-calculator">BMI Calculator</Link> shows the range for your exact
+            height, in metric or imperial units.
+          </p>
+          <p>
+            Each range is wide, about 15 to 21 kg, because people of the same height differ in frame and muscle.
+            There is no single ideal weight inside it. A broad-shouldered person naturally sits higher in the
+            range than a slight one.
           </p>
 
           <h2>Where the number came from</h2>
@@ -770,7 +791,8 @@ export const numberGuides: Guide[] = [
             The ethnicity point has a practical consequence. Research reviewed by a WHO expert group
             found that health risks rise at lower BMI values in many Asian populations, and it
             suggested 23 and 27.5 as additional points at which to take action. Several countries
-            use lower thresholds in their own guidance for that reason.
+            use lower thresholds in their own guidance for that reason; see{" "}
+            <Link href="/guides/bmi-cut-offs-for-asian-adults">BMI cut-offs for Asian adults</Link>.
           </p>
           <p>
             Height is a quieter problem. Because the formula squares height, it tends to read a

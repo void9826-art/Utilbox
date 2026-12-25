@@ -376,7 +376,7 @@ export const whyPdfAndImagesGuides: Guide[] = [
     description:
       "You filled in a PDF form, but the recipient sees empty boxes or the printout is blank. Why viewers disagree about form fields, and how flattening fixes it.",
     published: PUBLISHED,
-    updated: PUBLISHED,
+    updated: "2026-12-25",
     tools: ["pdf-flatten-form", "pdf-signature", "merge-pdf"],
     Body: function Body() {
       return (
@@ -446,12 +446,38 @@ export const whyPdfAndImagesGuides: Guide[] = [
             <Link href="/pdf/merge-pdf">Merge PDF</Link>.
           </p>
 
+          <h2>What flattening a PDF means</h2>
+          <p>
+            Flattening merges the two layers. Your answers become ordinary page content and the fields are
+            removed, so the form looks the same but there is nothing left to click or edit. You may be asked to
+            do it even when nothing looks wrong:
+          </p>
+          <ul>
+            <li>so nobody can change an answer by clicking on a field;</li>
+            <li>so the form looks and prints the same in every app;</li>
+            <li>
+              so forms can be merged. Two filled forms with the same field names can clash, and one set of
+              answers can overwrite the other.
+            </li>
+          </ul>
+          <p>
+            Flattening cannot be undone, and it does not hide anything: the answers can still be selected and
+            copied. To remove something for good, see{" "}
+            <Link href="/guides/how-to-redact-a-pdf">how to redact a PDF</Link>. If the tool finds no form
+            fields, the file is already flat, or its boxes were only ever printed lines.
+          </p>
+
           <h2>When not to flatten</h2>
           <p>
             Do not flatten a form that the recipient needs to process automatically — some organisations
             read the field values straight into their systems. If the instructions say to submit the
             fillable form, send the saved, unflattened copy and check it in a second viewer instead. If in
             doubt, ask which they want.
+          </p>
+          <p>
+            Do not flatten a file that already carries a certificate-based digital signature. That kind of
+            signature seals the file, and any later change makes it show as invalid. Fill, flatten, and only then
+            sign. A drawn or typed signature is just part of the page and is not affected.
           </p>
 
           <h2>Mistakes to avoid</h2>
@@ -470,8 +496,7 @@ export const whyPdfAndImagesGuides: Guide[] = [
           </ul>
           <p>
             For forms that are not fillable at all, see{" "}
-            <Link href="/guides/how-to-fill-in-a-pdf-form">how to fill in any PDF form</Link>, and for what
-            flattening does in general, <Link href="/guides/what-does-flattening-a-pdf-mean">what flattening a PDF means</Link>.
+            <Link href="/guides/how-to-fill-in-a-pdf-form">how to fill in any PDF form</Link>.
           </p>
         </>
       );

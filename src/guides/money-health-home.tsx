@@ -149,12 +149,12 @@ export const moneyHealthHomeGuides: Guide[] = [
   {
     slug: "dog-years-to-human-years",
     topic: "Calculations",
-    title: "Dog years to human years: why the ×7 rule is wrong",
-    seoTitle: "Dog Years to Human Years: What the Science Says",
+    title: "Dog and cat years to human years: why the ×7 rule is wrong",
+    seoTitle: "Dog Years and Cat Years to Human Years: Age Charts",
     description:
-      "How old a dog or cat really is in human terms, why size changes the answer, what a DNA study found, and a quick chart for small, medium, large and giant dogs.",
+      "How old a dog or cat really is in human terms: a chart for small to giant dogs, a chart for cats, life stages, and what a DNA study found.",
     published: PUBLISHED,
-    updated: PUBLISHED,
+    updated: "2026-12-25",
     tools: ["pet-age-calculator", "age-calculator", "weight-converter"],
     Body: function Body() {
       return (
@@ -262,9 +262,66 @@ export const moneyHealthHomeGuides: Guide[] = [
           <p>
             <strong>human age ≈ 24 + 4 × (cat age − 2)</strong>
           </p>
+          <table>
+            <thead>
+              <tr>
+                <th>Cat age</th>
+                <th>Human age</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1 year</td>
+                <td>15</td>
+              </tr>
+              <tr>
+                <td>2 years</td>
+                <td>24</td>
+              </tr>
+              <tr>
+                <td>5 years</td>
+                <td>36</td>
+              </tr>
+              <tr>
+                <td>7 years</td>
+                <td>44</td>
+              </tr>
+              <tr>
+                <td>10 years</td>
+                <td>56</td>
+              </tr>
+              <tr>
+                <td>15 years</td>
+                <td>76</td>
+              </tr>
+              <tr>
+                <td>20 years</td>
+                <td>96</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>Vets commonly divide a cat&apos;s life into four stages:</p>
+          <ul>
+            <li>
+              <strong>Kitten,</strong> up to 1 year.
+            </li>
+            <li>
+              <strong>Young adult,</strong> 1 to 6 years.
+            </li>
+            <li>
+              <strong>Mature adult,</strong> 7 to 10 years. Weight gain is common as activity drops.
+            </li>
+            <li>
+              <strong>Senior,</strong> over 10 years. Kidney, thyroid and dental problems become more common, and
+              a check-up every six months is often advised.
+            </li>
+          </ul>
+
+          <h2>Not sure how old your pet is?</h2>
           <p>
-            So a 10-year-old cat is about 56, and a 15-year-old about 76. Cats are commonly described as
-            senior from around 11 years old.
+            A vet can estimate the age of a rescue dog or cat from its teeth, eyes, coat and muscle tone. The
+            estimate is good for young animals and rougher after a few years, so treat the human age as rough
+            too.
           </p>
 
           <h2>Why it is worth knowing</h2>
@@ -289,7 +346,7 @@ export const moneyHealthHomeGuides: Guide[] = [
           </p>
           <ul>
             <li>stiffness, reluctance to jump or climb stairs, or slowing down on walks;</li>
-            <li>weight gain or loss without a change in diet;</li>
+            <li>weight gain or loss without a change in diet, or a cat losing weight while eating well;</li>
             <li>drinking or urinating more than usual;</li>
             <li>bad breath or difficulty eating, which can signal dental problems;</li>
             <li>cloudy eyes, confusion, or changes in sleep and temperament.</li>
@@ -767,7 +824,7 @@ export const moneyHealthHomeGuides: Guide[] = [
     description:
       "Convert American, British and metric recipes: why cups to grams depends on the ingredient, US and UK pints, spoons, and oven temperatures in °C, °F and gas marks.",
     published: PUBLISHED,
-    updated: PUBLISHED,
+    updated: "2026-12-25",
     tools: ["volume-converter", "weight-converter", "temperature-converter"],
     Body: function Body() {
       return (
@@ -823,6 +880,64 @@ export const moneyHealthHomeGuides: Guide[] = [
             bigger than a US pint. The <Link href="/converters/volume-converter">Volume Converter</Link>{" "}
             lists US and imperial units separately so you do not mix them up.
           </p>
+
+          <h2>US and UK pints, gallons and fluid ounces</h2>
+          <p>
+            The names match but the sizes do not. A UK pint holds 20 fluid ounces and a US pint holds 16, so the
+            UK pint is bigger even though the UK fluid ounce is slightly smaller.
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th>Unit</th>
+                <th>US</th>
+                <th>UK (imperial)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Fluid ounce</td>
+                <td>29.6 ml</td>
+                <td>28.4 ml</td>
+              </tr>
+              <tr>
+                <td>Pint</td>
+                <td>473 ml</td>
+                <td>568 ml</td>
+              </tr>
+              <tr>
+                <td>Quart</td>
+                <td>946 ml</td>
+                <td>1,137 ml</td>
+              </tr>
+              <tr>
+                <td>Gallon</td>
+                <td>3.785 litres</td>
+                <td>4.546 litres</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>
+            The US kept an older English measure, the wine gallon of 231 cubic inches. Britain replaced its
+            gallons with the imperial gallon in 1824, and the two have stayed apart since.
+          </p>
+          <ul>
+            <li>
+              <strong>Recipes:</strong> &ldquo;2 pints of milk&rdquo; is about 946 ml in an American recipe and
+              1,137 ml in a British one.
+            </li>
+            <li>
+              <strong>Labels:</strong> a bottle marked &ldquo;16.9 fl oz / 500 ml&rdquo; is using US fluid
+              ounces. When there is a millilitre figure, use that.
+            </li>
+            <li>
+              <strong>Fuel economy:</strong> 40 mpg in the UK is about 33 mpg in the US, because the gallons
+              differ. See <Link href="/guides/mpg-to-litres-per-100km">mpg and litres per 100 km</Link>.
+            </li>
+            <li>
+              <strong>Quick check:</strong> 1 litre is about 1.76 UK pints or 2.11 US pints.
+            </li>
+          </ul>
 
           <h2>Cups to grams: it depends on the ingredient</h2>
           <p>

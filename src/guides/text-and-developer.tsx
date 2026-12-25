@@ -428,11 +428,11 @@ export const textAndDeveloperGuides: Guide[] = [
     slug: "unix-timestamps-explained",
     topic: "Web & developer",
     title: "Unix timestamps explained: seconds, milliseconds and time zones",
-    seoTitle: "Unix Timestamps Explained (Seconds, ms, UTC)",
+    seoTitle: "Unix Timestamps Explained, and the Year 2038 Problem",
     description:
       "What a Unix timestamp is, how to tell seconds from milliseconds, why dates come out a day wrong, and the year 2038 problem — with examples you can check.",
     published: PUBLISHED,
-    updated: PUBLISHED,
+    updated: "2026-12-25",
     tools: ["timestamp-converter", "time-converter", "timezone-meeting-planner"],
     Body: function Body() {
       return (
@@ -545,12 +545,40 @@ export const textAndDeveloperGuides: Guide[] = [
 
           <h2>The year 2038 problem</h2>
           <p>
-            Systems that store a timestamp in a signed 32-bit integer can count only up to 2,147,483,647 —
-            19 January 2038 at 03:14:07 UTC. One second later the number overflows. Modern platforms use
-            64-bit values and are unaffected, but the limit still turns up in older software, embedded
-            devices and data formats, which is why it is worth checking any system expected to run past
-            2038.
+            Systems that store a timestamp in a signed 32-bit integer can count only up to 2,147,483,647, which
+            is 19 January 2038 at 03:14:07 UTC. One second later the number wraps round to −2,147,483,648, and
+            the date can jump back to 13 December 1901.
           </p>
+          <p>
+            Modern 64-bit systems are unaffected, and so are JavaScript dates. Most phones, laptops and servers
+            in use today will not notice 2038. The ones to check are:
+          </p>
+          <ul>
+            <li>
+              <strong>Embedded devices</strong> with long lives, such as industrial controllers, older routers,
+              car systems and building equipment. They are the hardest to update.
+            </li>
+            <li>
+              <strong>Databases</strong> with 32-bit timestamp columns. Some timestamp types have a range that
+              ends in January 2038.
+            </li>
+            <li>
+              <strong>File formats and protocols</strong> with a 32-bit seconds field, even on a modern computer.
+            </li>
+            <li>
+              <strong>Old software</strong> compiled for 32-bit systems.
+            </li>
+          </ul>
+          <p>
+            Trouble can start before 2038. Software that works out future dates, such as the end of a long loan
+            or a certificate&apos;s expiry, fails as soon as a result passes the limit. To check a system:
+          </p>
+          <ol>
+            <li>List the devices and software you expect to still be running in 2038.</li>
+            <li>Look for timestamps kept in 32-bit fields in code, database columns and file formats.</li>
+            <li>On a test copy, enter dates after 19 January 2038 and see what is stored and shown.</li>
+            <li>Move those fields to 64-bit numbers or to a proper date-time type.</li>
+          </ol>
 
           <h2>Related tools</h2>
           <p>

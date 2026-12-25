@@ -325,7 +325,7 @@ export const imagesSizesGuides: Guide[] = [
     description:
       "Exam, job and visa forms ask for a photo and signature at exact pixels and between a minimum and maximum KB. How to hit both numbers without a rejected upload.",
     published: PUBLISHED,
-    updated: PUBLISHED,
+    updated: "2026-12-25",
     tools: ["crop-image", "resize-image", "compress-image"],
     Body: function Body() {
       return (
@@ -339,6 +339,11 @@ export const imagesSizesGuides: Guide[] = [
           </p>
           <p>
             Always use the numbers from your own notice. The steps below work for any set of numbers.
+          </p>
+          <p>
+            Pixels and kilobytes are separate limits. Pixels are the width and height, which you set by cropping
+            and resizing. Kilobytes are how much storage the file takes, which you control mostly with the
+            compression quality. Get the pixels right first, then the kilobytes.
           </p>
 
           <h2>Step 1: take good source images</h2>
@@ -373,7 +378,8 @@ export const imagesSizesGuides: Guide[] = [
           <p>
             In <Link href="/image/resize-image">Resize Image</Link>, choose By pixels and type the exact width
             and height. Because you cropped to the right proportion, nothing is distorted. Save as JPG, which is
-            what most portals expect.
+            what most portals expect. Shrinking keeps a photo sharp; enlarging a small one makes it soft, so take
+            a new picture instead.
           </p>
 
           <h2>Step 4: land inside the KB range</h2>
@@ -382,7 +388,11 @@ export const imagesSizesGuides: Guide[] = [
             watching the file size.
           </p>
           <ul>
-            <li>Too large: lower the quality a step at a time until it is under the maximum.</li>
+            <li>
+              Too large: lower the quality a step at a time until it is under the maximum. If it is still too big
+              at a quality of about 60, check the pixels. An image larger than the form asks for is the usual
+              cause.
+            </li>
             <li>
               Too small, below the minimum: raise the quality. A tiny image at very high quality can still be
               under a minimum like 20 KB; in that case quality 95 or above usually lifts it into range.
@@ -392,6 +402,13 @@ export const imagesSizesGuides: Guide[] = [
             Aim for the middle of the range rather than just under the limit, so a slightly different way of
             counting KB on the portal does not reject it. All of this runs in your browser, so your photo and
             signature are not uploaded to any third-party site.
+          </p>
+
+          <h2>If the form mentions DPI</h2>
+          <p>
+            For an upload, only the pixels and the file size count. A DPI figure usually describes how the photo
+            will be printed on an admit card or ID, and the pixel size already allows for it. If the form insists
+            on a DPI value, see <Link href="/guides/what-dpi-means-for-printing">what DPI means</Link>.
           </p>
 
           <h2>Why uploads are still rejected</h2>
@@ -417,9 +434,7 @@ export const imagesSizesGuides: Guide[] = [
           <p>
             For printed passport-style photos at millimetre sizes, see{" "}
             <Link href="/guides/how-to-make-a-passport-photo-at-home">making a passport photo at home</Link>.
-            For general advice on hitting a size in KB, see{" "}
-            <Link href="/guides/resize-a-photo-to-exact-size-and-kb">resizing a photo to exact pixels and KB</Link>
-            .
+            Keep your original photo, so you can start again if the requirements change.
           </p>
         </>
       );

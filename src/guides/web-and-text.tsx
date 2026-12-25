@@ -305,10 +305,10 @@ export const webAndTextGuides: Guide[] = [
     title: "UTM parameters explained: how to see which links bring you visitors",
     seoTitle: "UTM Parameters Explained: Track Your Links",
     description:
-      "What utm_source, utm_medium and utm_campaign do, how to name them consistently, where the results appear, and the mistakes that corrupt your data.",
+      "What utm_source, utm_medium and utm_campaign do, how to name them, where the results appear, and why tagged visits can show up as direct or unassigned.",
     published: PUBLISHED,
-    updated: PUBLISHED,
-    tools: ["utm-builder", "qr-code-generator", "url-encoder"],
+    updated: "2026-12-25",
+    tools: ["utm-builder", "qr-code-generator", "url-encoder", "url-decoder"],
     Body: function Body() {
       return (
         <>
@@ -409,6 +409,44 @@ export const webAndTextGuides: Guide[] = [
             In Google Analytics 4, open Reports, then Acquisition, then Traffic acquisition. Change
             the main column to session source / medium or session campaign to see each tagged link
             separately. Other analytics tools have similar campaign reports.
+          </p>
+
+          <h2>Why tagged visits show up as Direct or Unassigned</h2>
+          <p>
+            Either the tags never reach your analytics, or they arrive in a form it cannot classify. To find out
+            which, click your link from where visitors will click it (the email, the app, the QR code) and look at
+            the address bar once the page has loaded.
+          </p>
+          <p>
+            <strong>If the tags are gone</strong>, something removed them on the way:
+          </p>
+          <ul>
+            <li>
+              A redirect dropped everything after the question mark. Check http to https, www, and any link
+              shortener.
+            </li>
+            <li>
+              The tags come after a #. <code className="break-all">/page?utm_source=x#section</code> works;{" "}
+              <code className="break-all">/page#section?utm_source=x</code> does not.
+            </li>
+            <li>The address already had a question mark. Join the tags on with &amp;, not a second ?.</li>
+            <li>A privacy tool or email security service stripped them. Expect to lose a few visits this way.</li>
+          </ul>
+          <p>
+            <strong>If the tags are there</strong>, check the names and values. The{" "}
+            <Link href="/developer/url-decoder">URL Decoder</Link> shows each parameter on its own:
+          </p>
+          <ul>
+            <li>Misspelled names such as utm_soruce or utm-source are ignored.</li>
+            <li>Source and medium both need a value.</li>
+            <li>
+              A medium your analytics has no rule for, such as newsletter-oct or print, lands in Unassigned. The
+              visits are still counted, and the source / medium report shows them.
+            </li>
+          </ul>
+          <p>
+            <strong>If both look right</strong>, analytics may not have run at all: the visitor declined cookies,
+            uses an ad blocker, or left before the page finished loading.
           </p>
 
           <h2>Mistakes that corrupt your data</h2>

@@ -5,128 +5,6 @@ import type { Guide } from "./index";
 const PUBLISHED = "2026-10-03";
 
 export const healthHomeUnitsGuides: Guide[] = [
-  {
-    slug: "healthy-weight-for-my-height",
-    topic: "Calculations",
-    title: "What is a healthy weight for my height?",
-    seoTitle: "Healthy Weight for My Height: Chart in kg and lb",
-    description:
-      "The healthy weight range for your height in kilograms and pounds, how it is worked out from BMI, and why it is a range rather than a single ideal number.",
-    published: PUBLISHED,
-    updated: PUBLISHED,
-    tools: ["bmi-calculator", "weight-converter", "length-converter"],
-    Body: function Body() {
-      return (
-        <>
-          <p>
-            There is no single ideal weight for a given height. Health guidance uses a range, based on body mass
-            index (BMI), within which weight-related health risks are lowest for most adults. Knowing your range is
-            more useful than chasing one number, and it is easy to work out.
-          </p>
-
-          <h2>Healthy weight ranges by height</h2>
-          <p>These ranges correspond to a BMI of 18.5 to 24.9, the standard adult healthy range.</p>
-          <table>
-            <thead>
-              <tr>
-                <th>Height</th>
-                <th>Kilograms</th>
-                <th>Pounds</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>152 cm (5 ft 0)</td>
-                <td>43–58</td>
-                <td>95–127</td>
-              </tr>
-              <tr>
-                <td>160 cm (5 ft 3)</td>
-                <td>47–64</td>
-                <td>104–141</td>
-              </tr>
-              <tr>
-                <td>168 cm (5 ft 6)</td>
-                <td>52–70</td>
-                <td>115–154</td>
-              </tr>
-              <tr>
-                <td>170 cm (5 ft 7)</td>
-                <td>53–72</td>
-                <td>118–159</td>
-              </tr>
-              <tr>
-                <td>175 cm (5 ft 9)</td>
-                <td>57–76</td>
-                <td>125–168</td>
-              </tr>
-              <tr>
-                <td>183 cm (6 ft 0)</td>
-                <td>62–83</td>
-                <td>136–184</td>
-              </tr>
-            </tbody>
-          </table>
-          <p>
-            For your exact height, the <Link href="/calculators/bmi-calculator">BMI Calculator</Link> shows the
-            healthy weight range alongside your BMI, in metric or imperial units.
-          </p>
-
-          <h2>How the range is calculated</h2>
-          <p>
-            BMI is weight in kilograms divided by height in metres squared. Turning that around, weight = BMI ×
-            height². For 1.70 m: 18.5 × 1.70² = 53.5 kg at the bottom of the range, and 24.9 × 1.70² = 72.0 kg at
-            the top. The range is wide because people of the same height differ in frame, muscle and build.
-          </p>
-
-          <h2>Why a range, not a target</h2>
-          <ul>
-            <li>
-              <strong>Build:</strong> a broad-shouldered person with a heavy frame sits naturally higher in the
-              range than a slight one.
-            </li>
-            <li>
-              <strong>Muscle:</strong> muscle is denser than fat. Athletes can have a BMI above 25 with little body
-              fat.
-            </li>
-            <li>
-              <strong>Age:</strong> some research suggests slightly higher weights carry little extra risk in older
-              adults, while being underweight carries more.
-            </li>
-            <li>
-              <strong>Ethnicity:</strong> for people of South Asian, Chinese and some other backgrounds, health risks
-              start at a lower BMI. See{" "}
-              <Link href="/guides/bmi-cut-offs-for-asian-adults">BMI cut-offs for Asian adults</Link>.
-            </li>
-          </ul>
-
-          <h2>Better together: waist measurement</h2>
-          <p>
-            Fat around the middle is more closely linked to heart disease and diabetes than total weight. A simple
-            check used in UK guidance is the waist-to-height ratio: your waist should be less than half your
-            height. Measure around the middle, halfway between the bottom of the ribs and the top of the hips. At
-            170 cm tall, that means a waist under 85 cm.
-          </p>
-
-          <h2>Converting units</h2>
-          <p>
-            If your scale shows stones or pounds and the chart is in kilograms, use the{" "}
-            <Link href="/converters/weight-converter">Weight Converter</Link>. For heights in feet and inches, the{" "}
-            <Link href="/converters/length-converter">Length Converter</Link> gives centimetres, and the guide to{" "}
-            <Link href="/guides/height-in-feet-and-centimetres">height in feet and centimetres</Link> has a table.
-          </p>
-
-          <h2>Not for children or pregnancy</h2>
-          <p>
-            Adult BMI ranges do not apply to children and teenagers, who are assessed with age- and sex-specific
-            growth charts, or during pregnancy. For anyone with a medical condition, a health professional&apos;s
-            advice should come before any chart. For what BMI does and does not tell you, see{" "}
-            <Link href="/guides/what-your-bmi-means">what your BMI means</Link>.
-          </p>
-        </>
-      );
-    },
-  },
 
   {
     slug: "bmi-cut-offs-for-asian-adults",
@@ -229,9 +107,8 @@ export const healthHomeUnitsGuides: Guide[] = [
             <li>Muscle still counts: a very muscular person may have a high BMI with low risk.</li>
           </ul>
           <p>
-            For the standard ranges and what BMI misses, see{" "}
-            <Link href="/guides/what-your-bmi-means">what your BMI means</Link>. For weight ranges by height, see{" "}
-            <Link href="/guides/healthy-weight-for-my-height">healthy weight for my height</Link>.
+            For the standard ranges, healthy weights by height and what BMI misses, see{" "}
+            <Link href="/guides/what-your-bmi-means">what your BMI means</Link>.
           </p>
         </>
       );
