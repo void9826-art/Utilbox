@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
 
+import { MERGED_GUIDES } from "./src/guides/merged";
+
 /**
  * Response headers applied to every route.
  *
@@ -37,6 +39,13 @@ const securityHeaders = [
 ];
 
 const nextConfig: NextConfig = {
+  async redirects() {
+    return Object.entries(MERGED_GUIDES).map(([from, to]) => ({
+      source: `/guides/${from}`,
+      destination: `/guides/${to}`,
+      permanent: true,
+    }));
+  },
   async headers() {
     return [
       { source: "/:path*", headers: securityHeaders },

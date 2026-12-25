@@ -11,9 +11,9 @@ export const conversionsAndMoneyGuides: Guide[] = [
     title: "How to calculate a discount, a sale price and a stacked offer",
     seoTitle: "How to Calculate a Discount and a Sale Price",
     description:
-      "Work out a sale price, the real saving from stacked discounts, an original price from a sale price, and whether a multi-buy is actually a bargain.",
+      "Work out a sale price, stacked discounts and the price before a sale, and see the real discount behind buy one get one free, 3 for 2 and half-price offers.",
     published: PUBLISHED,
-    updated: PUBLISHED,
+    updated: "2026-12-25",
     tools: ["discount-calculator", "percentage-calculator", "tax-calculator"],
     Body: function Body() {
       return (
@@ -73,6 +73,65 @@ export const conversionsAndMoneyGuides: Guide[] = [
             <li>
               <strong>Percentages and fixed amounts:</strong> 10 off a 40 item is 25% off; 10 off a 200
               item is 5%. Convert both to the same terms before comparing offers.
+            </li>
+          </ul>
+
+          <h2>Buy one get one free, 3 for 2 and half-price offers</h2>
+          <p>
+            A multi-buy is a discount on the whole bundle, not on each item. Divide what you save by what the
+            items would normally cost together:
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th>Offer</th>
+                <th>You pay for</th>
+                <th>Real discount</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Buy one, get one free</td>
+                <td>1 of 2</td>
+                <td>50%</td>
+              </tr>
+              <tr>
+                <td>3 for 2</td>
+                <td>2 of 3</td>
+                <td>33.3%</td>
+              </tr>
+              <tr>
+                <td>4 for the price of 3</td>
+                <td>3 of 4</td>
+                <td>25%</td>
+              </tr>
+              <tr>
+                <td>Second item half price</td>
+                <td>1.5 of 2</td>
+                <td>25%</td>
+              </tr>
+              <tr>
+                <td>Buy 2, get a third half price</td>
+                <td>2.5 of 3</td>
+                <td>16.7%</td>
+              </tr>
+            </tbody>
+          </table>
+          <ul>
+            <li>
+              <strong>Mixed prices lower the saving.</strong> The cheapest item is usually the free one. Items at
+              12.00, 7.00 and 5.00 on 3 for 2 save 5 ÷ 24 = 20.8%, not 33.3%.
+            </li>
+            <li>
+              <strong>Compare the price per item.</strong> 10.00 with buy one get one free is 5.00 each if you
+              want two. If you want one, a shop selling it at 6.50 is cheaper.
+            </li>
+            <li>
+              <strong>A voucher on top multiplies.</strong> 3 for 2 and then 10% off is 40% off, not 43.3%.
+            </li>
+            <li>
+              <strong>&ldquo;Free delivery over 40&rdquo; works the same way.</strong> Adding a 9.00 item you did
+              not want, to avoid a 4.00 delivery charge, costs you 5.00 more.
             </li>
           </ul>
 

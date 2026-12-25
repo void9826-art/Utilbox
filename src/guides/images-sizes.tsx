@@ -310,7 +310,7 @@ export const imagesSizesGuides: Guide[] = [
             padded image works there. For a profile picture that is round by design, with a ring around it, see{" "}
             <Link href="/guides/how-to-make-a-round-profile-picture">how to make a round profile picture</Link>.
             If you want the whole photo on an Instagram post with white borders, see{" "}
-            <Link href="/guides/add-white-borders-for-instagram">adding white borders for Instagram</Link>.
+            <Link href="/guides/instagram-image-sizes">adding white borders for Instagram</Link>.
           </p>
         </>
       );
@@ -800,117 +800,4 @@ export const imagesSizesGuides: Guide[] = [
     },
   },
 
-  {
-    slug: "add-white-borders-for-instagram",
-    topic: "Images",
-    title: "How to post a whole photo on Instagram with white borders",
-    seoTitle: "How to Add White Borders to Fit a Photo on Instagram",
-    description:
-      "Instagram crops photos that are too wide or too tall. How to add white or coloured borders so the whole picture fits in a square, portrait or story frame.",
-    published: PUBLISHED,
-    updated: PUBLISHED,
-    tools: ["instagram-image-resizer", "crop-image", "compress-image"],
-    Body: function Body() {
-      return (
-        <>
-          <p>
-            Instagram accepts photos within a range of shapes, from a fairly wide landscape to a 4:5 portrait.
-            Anything outside that range is cropped when you post it: a panorama loses its ends, a tall phone
-            screenshot loses its top and bottom. Adding borders, usually white, makes the whole picture fit and
-            gives a feed a tidy, consistent look.
-          </p>
-
-          <h2>Choose the frame</h2>
-          <table>
-            <thead>
-              <tr>
-                <th>Frame</th>
-                <th>Pixels</th>
-                <th>Best for</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Square</td>
-                <td>1080 × 1080</td>
-                <td>Consistent grids, mixed shapes</td>
-              </tr>
-              <tr>
-                <td>Portrait</td>
-                <td>1080 × 1350</td>
-                <td>Most space in the feed</td>
-              </tr>
-              <tr>
-                <td>Landscape</td>
-                <td>1080 × 566</td>
-                <td>Wide scenes</td>
-              </tr>
-              <tr>
-                <td>Story or Reel</td>
-                <td>1080 × 1920</td>
-                <td>Full-screen vertical</td>
-              </tr>
-            </tbody>
-          </table>
-          <p>
-            Portrait takes up the most screen space as people scroll, so a landscape photo padded to a 4:5
-            portrait frame is smaller but still uses the space. Square is the classic choice if you want every
-            post to line up.
-          </p>
-
-          <h2>Add borders step by step</h2>
-          <ol>
-            <li>
-              Open the <Link href="/image/instagram-image-resizer">Instagram Image Resizer</Link> and add your
-              photo.
-            </li>
-            <li>Choose a frame: Square post, Portrait post, Landscape post or Story or Reel.</li>
-            <li>Choose the framing option Fit and pad. The whole photo is fitted inside the frame.</li>
-            <li>Set the padding colour. White is classic; black suits night shots; a muted tone can match a theme.</li>
-            <li>Download and post. Instagram has nothing left to crop.</li>
-          </ol>
-
-          <h2>Even borders on every side</h2>
-          <p>
-            Fit and pad adds borders on two sides only: top and bottom for a wide photo, left and right for a
-            tall one. Some people prefer a thin border on all four sides, like a print with a mount. To get that,
-            crop a sliver from the photo&apos;s longer side first in <Link href="/image/crop-image">Crop Image</Link>{" "}
-            so it is slightly smaller than the frame&apos;s shape in both directions, then pad. A simpler
-            alternative is to accept two-sided borders, which most feeds use.
-          </p>
-
-          <h2>Why the photo looks soft after posting</h2>
-          <p>
-            Instagram resizes everything to 1080 pixels wide and compresses it again. Uploading exactly 1080
-            pixels wide gives the app less reason to resize and usually keeps the result sharper. The resizer
-            already outputs 1080-pixel images. Avoid uploading an image you have already compressed heavily: two
-            rounds of compression show as smeared detail and blocky skies. The guide to{" "}
-            <Link href="/guides/why-photos-look-blurry-after-upload">why photos look blurry after uploading</Link>{" "}
-            covers the other causes.
-          </p>
-
-          <h2>Carousels</h2>
-          <p>
-            In a carousel post, every slide takes the shape of the first one. If you mix portrait and landscape
-            photos, pad them all to the same frame before uploading so none of them is cropped.
-          </p>
-
-          <h2>Stories</h2>
-          <p>
-            Stories are tall: 9:16. A normal landscape photo on a story sits as a small band in the middle. Fit
-            and pad on the Story format gives you control of the background colour; leave room at the top and
-            bottom, where the app puts your name and the reply bar.
-          </p>
-          <p>
-            The full set of sizes is in <Link href="/guides/instagram-image-sizes">Instagram image sizes</Link>.
-            For borders on profile pictures elsewhere, see{" "}
-            <Link href="/guides/whatsapp-profile-photo-without-cropping">
-              setting a full photo as a WhatsApp profile picture
-            </Link>
-            .
-          </p>
-        </>
-      );
-    },
-  },
 ];

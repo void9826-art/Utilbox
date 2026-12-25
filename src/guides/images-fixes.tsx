@@ -622,8 +622,7 @@ export const imagesFixesGuides: Guide[] = [
             <Link href="/guides/jpg-vs-png-vs-webp">JPG vs PNG vs WebP</Link>.
           </p>
           <p>
-            For Instagram specifically, see <Link href="/guides/instagram-image-sizes">Instagram image sizes</Link>{" "}
-            and <Link href="/guides/add-white-borders-for-instagram">adding white borders to fit a photo</Link>.
+            For Instagram specifically, see <Link href="/guides/instagram-image-sizes">Instagram image sizes</Link>.
           </p>
         </>
       );

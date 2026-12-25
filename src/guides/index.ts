@@ -10,6 +10,7 @@ import { imagesFixesGuides } from "./images-fixes";
 import { imagesQuickFixesGuides } from "./images-quick-fixes";
 import { imagesSizesGuides } from "./images-sizes";
 import { imagesWebAndPrintGuides } from "./images-web-and-print";
+import { MERGED_GUIDES } from "./merged";
 import { moneyAndEverydayGuides } from "./money-and-everyday-sums";
 import { moneyHealthHomeGuides } from "./money-health-home";
 import { numberGuides } from "./numbers";
@@ -162,6 +163,10 @@ export const HIDDEN_FROM_SEARCH = new Set([
 
 for (const slug of HIDDEN_FROM_SEARCH) {
   if (!bySlug.has(slug)) throw new Error(`HIDDEN_FROM_SEARCH names a guide that does not exist: ${slug}`);
+}
+
+for (const [from, to] of Object.entries(MERGED_GUIDES)) {
+  if (bySlug.has(from) || !bySlug.has(to)) throw new Error(`MERGED_GUIDES is out of date: ${from} -> ${to}`);
 }
 
 export const SEARCHABLE_GUIDES = GUIDES.filter((guide) => !HIDDEN_FROM_SEARCH.has(guide.slug));

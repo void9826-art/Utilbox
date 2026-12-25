@@ -464,11 +464,11 @@ export const imagesWebAndPrintGuides: Guide[] = [
     slug: "instagram-image-sizes",
     topic: "Images",
     title: "Instagram image sizes, and how to stop Instagram ruining your photos",
-    seoTitle: "Instagram Image Sizes and How to Keep Photos Sharp",
+    seoTitle: "Instagram Image Sizes and How to Add White Borders",
     description:
-      "The sizes Instagram uses for posts, Stories and Reels, why uploads come out soft or cropped, and how to prepare pictures so they stay sharp.",
+      "The sizes Instagram uses for posts, Stories and Reels, how to add white borders so nothing is cropped, and how to keep photos sharp after upload.",
     published: PUBLISHED,
-    updated: PUBLISHED,
+    updated: "2026-12-25",
     tools: ["instagram-image-resizer", "crop-image", "circle-crop-image"],
     Body: function Body() {
       return (
@@ -566,6 +566,29 @@ export const imagesWebAndPrintGuides: Guide[] = [
           <p>
             For a landscape photo where everything matters, the landscape post shape is often the
             better choice than forcing it into a portrait frame.
+          </p>
+
+          <h2>Post a whole photo with white borders</h2>
+          <p>
+            Instagram crops photos that are too wide or too tall: a panorama loses its ends, a tall phone
+            screenshot loses its top and bottom. Borders keep the whole picture and give a feed a consistent
+            look.
+          </p>
+          <ol>
+            <li>
+              Add the photo to the <Link href="/image/instagram-image-resizer">Instagram Image Resizer</Link> and
+              choose a size. Portrait fills the most screen; square keeps a grid even.
+            </li>
+            <li>Choose Fit and pad.</li>
+            <li>
+              Set the padding colour. White is the classic choice, black suits night shots, and a muted tone can
+              match a theme.
+            </li>
+            <li>Download it and post. The picture already fits, so there is nothing left to crop.</li>
+          </ol>
+          <p>
+            The borders go on two sides only: top and bottom for a wide photo, left and right for a tall one. In
+            a carousel, pad every photo to the same size.
           </p>
 
           <h2>Stories and Reels: mind the edges</h2>

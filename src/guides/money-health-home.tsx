@@ -13,7 +13,7 @@ export const moneyHealthHomeGuides: Guide[] = [
     description:
       "Why dividing by 365 gives the wrong age, how to count years, months and days, what happens to 29 February birthdays, and how to find an age on a cut-off date.",
     published: PUBLISHED,
-    updated: PUBLISHED,
+    updated: "2026-12-25",
     tools: ["age-calculator", "time-converter", "pet-age-calculator"],
     Body: function Body() {
       return (
@@ -87,6 +87,35 @@ export const moneyHealthHomeGuides: Guide[] = [
             The same works for any two dates — the length of a tenancy, the time since an event, the
             age of a building — because counting the gap between two dates is the same calculation.
           </p>
+
+          <h2>Age limits for exams and jobs</h2>
+          <p>
+            Recruitment exams and job notices set a cut-off, such as &ldquo;between 21 and 30 years of age as on 1
+            January 2026&rdquo;. In the calculator, change &ldquo;Age at this date&rdquo; to the cut-off. Someone
+            born on 15 August 2003 is 22 years, 4 months and 17 days old on that date, so they are inside the
+            limit.
+          </p>
+          <ul>
+            <li>
+              <strong>Check what the upper limit means.</strong> In many recruitment exams you reach the limit on
+              the birthday itself: with an upper limit of 30, you are too old if you turn 30 on or before the
+              cut-off date. Other notices accept you until the day before you turn 31.
+            </li>
+            <li>
+              <strong>Trust the birth-date range.</strong> If the notice says &ldquo;born not earlier than … and
+              not later than …&rdquo;, that settles it. Compare your date of birth directly; both end dates
+              usually count.
+            </li>
+            <li>
+              <strong>Add any relaxation first.</strong> Many notices raise the upper limit by a few years for
+              certain categories.
+            </li>
+            <li>
+              <strong>Use the date on your documents.</strong> Eligibility is checked against the record the
+              notice names, usually a school-leaving certificate, birth certificate or passport. If two of them
+              disagree, sort it out before applying.
+            </li>
+          </ul>
 
           <h2>Does the day of birth count?</h2>
           <p>
